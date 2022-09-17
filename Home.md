@@ -17,13 +17,13 @@ Cutter is a free and open-source reverse engineering platform powered by [rizin]
 
 Cutter release binaries for all major platforms (Linux, macOS, Windows) can be downloaded from [GitHub Releases](https://linkify.me/ETYGsJv).
 
-- [**Linux releases**](https://linkify.me/ETYGsJv): Download the `.AppImage` file. Then make it executable and run as below or use [AppImageLauncher](https://github.com/TheAssassin/AppImageLauncher).
+- **Linux**: Download the `.AppImage` file. Then make it executable and run as below or use [AppImageLauncher](https://github.com/TheAssassin/AppImageLauncher).
 
     `chmod +x Cutter*.AppImage; ./Cutter*.AppImage`
-- [**macOS releases**](https://linkify.me/ETYGsJv): Download the `.dmg` file or use [Homebrew Cask](https://github.com/Homebrew/homebrew-cask):
+- **macOS**: Download the `.dmg` file or use [Homebrew Cask](https://github.com/Homebrew/homebrew-cask):
 
     `brew install --cask cutter`
-- [**Windows releases**](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip): Download the `.zip` archive or use [Chocolatey](https://chocolatey.org):
+- **Windows**: Download the `.zip` archive or use [Chocolatey](https://chocolatey.org):
 
     `choco install cutter`
 
