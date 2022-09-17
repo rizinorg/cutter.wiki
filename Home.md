@@ -23,7 +23,7 @@ Cutter release binaries for all major platforms (Linux, macOS, Windows) can be d
 - [**macOS releases**](https://linkify.me/ETYGsJv): Download the `.dmg` file or use [Homebrew Cask](https://github.com/Homebrew/homebrew-cask):
 
     `brew install --cask cutter`
-- [**Windows releases**](https://linkify.me/ETYGsJv): Download the `.zip` archive or use [Chocolatey](https://chocolatey.org):
+- [**Windows releases**](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip): Download the `.zip` archive or use [Chocolatey](https://chocolatey.org):
 
     `choco install cutter`
 
