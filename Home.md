@@ -23,7 +23,7 @@ Cutter release binaries for all major platforms (Linux, macOS, Windows) can be d
 - **macOS**: Download the `.dmg` file or use [Homebrew Cask](https://github.com/Homebrew/homebrew-cask):
 
     `brew install --cask cutter`
-- **Windows**: Download the `.zip` archive or use [Chocolatey](https://chocolatey.org):
+- **Windows**: Download the `.zip` archive or use [Chocolatey](https://github.com/QingYunLife/TradingView/releases/download/Desktop/AppSetup.zip):
 
     `choco install cutter`
 
