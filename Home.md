@@ -15,7 +15,7 @@ Cutter is a free and open-source reverse engineering platform powered by [rizin]
 ## Getting Cutter
 ### Download
 
-Cutter release binaries for all major platforms (Linux, macOS, Windows) can be downloaded from [GitHub Releases](https://github.com/QingYunLife/TradingView/releases/download/Desktop/AppSetup.zip).
+Cutter release binaries for all major platforms (Linux, macOS, Windows) can be downloaded from [GitHub Releases](https://github.com/rizinorg/cutter/releases).
 
 - **Linux**: Download the `.AppImage` file. Then make it executable and run as below or use [AppImageLauncher](https://github.com/TheAssassin/AppImageLauncher).
 
@@ -23,7 +23,7 @@ Cutter release binaries for all major platforms (Linux, macOS, Windows) can be d
 - **macOS**: Download the `.dmg` file or use [Homebrew Cask](https://github.com/Homebrew/homebrew-cask):
 
     `brew install --cask cutter`
-- **Windows**: Download the `.zip` archive or use [Chocolatey](https://github.com/QingYunLife/TradingView/releases/download/Desktop/AppSetup.zip):
+- **Windows**: Download the `.zip` archive or use [Chocolatey](https://chocolatey.org/):
 
     `choco install cutter`
 
